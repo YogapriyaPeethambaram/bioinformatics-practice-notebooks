@@ -1,14 +1,23 @@
-# My Jupyter Notebooks
+# Bioinformatics Practice Notebooks
 
-Practice notebooks on bioinformatics and data visualisation in Python and R.
+Practice notebooks on bioinformatics and data analysis in Python and R.
 
 ## Python
 
-- **Biopython:** sequence objects, transcription, translation and fetching records (`Biopython-Basicsedited.ipynb`, `edited-biopythonclass2.ipynb`, `Biopythonclass3*.ipynb`)
-- **Sequence handling:** string operations on DNA and RNA sequences (`Parsing Fasta Files*.ipynb`, `gene splices*.ipynb`)
-- **Plotting:** Matplotlib and Seaborn (`plots.ipynb`)
+| Notebook | Topic |
+|---|---|
+| `biopython-01-sequence-basics.ipynb` | Sequence objects and basic operations |
+| `biopython-02-file-parsing.ipynb` | FASTA and GenBank file parsing |
+| `biopython-03-transcription-and-translation.ipynb` | Transcription, translation and fetching records |
+| `biopython-04-mutable-sequences.ipynb` | Mutable sequences and codon tables |
+| `python-strings-and-fasta-parsing.ipynb` | String operations and FASTA files |
+| `gene-splicing-and-dot-plot.ipynb` | Gene splicing and dot plots |
+| `python-plotting-and-data-cleaning.ipynb` | Matplotlib, Seaborn and pandas |
 
 ## R
 
-- **Sequence analysis:** Biostrings, biomaRt, seqinr and msa (`Biostrings2 and Biomart.ipynb`, `SeqinR.ipynb`)
-- **Visualisation:** ggplot2 (`ggplotlatest.ipynb`)
+| Notebook | Topic |
+|---|---|
+| `r-biostrings-and-biomart.ipynb` | Biostrings and biomaRt |
+| `r-seqinr-alignment-and-tree.ipynb` | Sequence retrieval, alignment and phylogenetic tree |
+| `r-ggplot2-visualisation.ipynb` | Visualisation with ggplot2 |
